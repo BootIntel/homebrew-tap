@@ -7,32 +7,32 @@
 #
 # On every version bump, update `version` and all four sha256 values from the
 # SHA256SUMS artifact of the matching release. The values below are from
-# https://github.com/BootIntel/cli/releases/download/cli-v0.16.1/SHA256SUMS
+# https://github.com/BootIntel/cli/releases/download/cli-v0.17.0/SHA256SUMS
 class Bootintel < Formula
   desc "Interactive UART capture and streaming boot-log analysis"
   homepage "https://bootintel.com"
-  version "0.16.1"
+  version "0.17.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/BootIntel/cli/releases/download/cli-v#{version}/bootintel-v#{version}-aarch64-macos.tar.gz"
-      sha256 "49ceca2280ecd1ca93849f0ef05e6999f5c3a3274946b0b59d8b0932b433dda6"
+      sha256 "6a33935aac63155fffedca8ca405cbe1b068c0402cafa86aca5be0d26090a536"
     end
     on_intel do
       url "https://github.com/BootIntel/cli/releases/download/cli-v#{version}/bootintel-v#{version}-x86_64-macos.tar.gz"
-      sha256 "44850e35d23b4362057da84773fb6d71ad72064fa252c0faf9b03c6fa8bbc8f2"
+      sha256 "83f80285c4d9ab1b0141c4ec69f405ee06308dca469f90e012374a0f3187fdfd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/BootIntel/cli/releases/download/cli-v#{version}/bootintel-v#{version}-aarch64-linux.tar.gz"
-      sha256 "a44650b8c5e5fa88e8848a419e1782d59b0ebba2c314f4ccf19ee73e4a6e625f"
+      sha256 "eaf641a0bccdb81dd7e146e58450385fbd6d805f933858bac592ff3a44315360"
     end
     on_intel do
       url "https://github.com/BootIntel/cli/releases/download/cli-v#{version}/bootintel-v#{version}-x86_64-linux.tar.gz"
-      sha256 "5401e31e8d90468228b9947a09f438741878e3c51a38980f31f43ca9fe4a074d"
+      sha256 "4b325997c4835d090780aec7f16aaae49c62fc7709ecf5e4a7747c801b4362c8"
     end
   end
 
